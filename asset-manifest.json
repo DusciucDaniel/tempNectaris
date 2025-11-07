@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/DusciucDaniel/tempNectaris.git/static/css/main.f855e6bc.css",
+    "main.js": "/DusciucDaniel/tempNectaris.git/static/js/main.64b328fa.js",
+    "static/js/453.9799b89c.chunk.js": "/DusciucDaniel/tempNectaris.git/static/js/453.9799b89c.chunk.js",
+    "static/media/logo.svg": "/DusciucDaniel/tempNectaris.git/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/DusciucDaniel/tempNectaris.git/index.html",
+    "main.f855e6bc.css.map": "/DusciucDaniel/tempNectaris.git/static/css/main.f855e6bc.css.map",
+    "main.64b328fa.js.map": "/DusciucDaniel/tempNectaris.git/static/js/main.64b328fa.js.map",
+    "453.9799b89c.chunk.js.map": "/DusciucDaniel/tempNectaris.git/static/js/453.9799b89c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.64b328fa.js"
+  ]
+}
